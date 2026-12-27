@@ -450,7 +450,7 @@
                 <img src="images/logos/gamechanger.png" alt="GameChanger Logo" class="w-12 h-12 rounded-xl border border-hairline bg-obsidian object-contain shrink-0 mt-0.5">
                 <div class="flex flex-col gap-1.5">
                   <div class="flex flex-wrap items-center gap-3">
-                    <span class="px-3 py-1 rounded-full bg-carbon-elevated border border-hairline font-mono text-xs text-android-mint">Current · 4 yrs 8 mos</span>
+                    <span id="gc-tenure" class="px-3 py-1 rounded-full bg-carbon-elevated border border-hairline font-mono text-xs text-android-mint">Current · 4 yrs 8 mos</span>
                     <span class="font-mono text-xs text-ink-muted">May 2022 – Present · Marietta, GA / New York, NY 🇺🇸</span>
                   </div>
                   <h3 class="font-display text-2xl font-bold text-ink-primary">Android &amp; Full-Stack Engineer @ GameChanger</h3>
@@ -807,5 +807,20 @@
       </div>
     </footer>
   </div>
+  <script>
+    (function () {
+      var el = document.getElementById('gc-tenure');
+      if (!el) return;
+      var now = new Date();
+      var totalMonths = (now.getFullYear() - 2022) * 12 + (now.getMonth() - 4) + 1;
+      if (totalMonths < 1) return;
+      var yrs = Math.floor(totalMonths / 12);
+      var mos = totalMonths % 12;
+      var parts = [];
+      if (yrs > 0) parts.push(yrs + (yrs === 1 ? ' yr' : ' yrs'));
+      if (mos > 0) parts.push(mos + (mos === 1 ? ' mo' : ' mos'));
+      el.textContent = 'Current · ' + parts.join(' ');
+    })();
+  </script>
 </body>
 </html>
