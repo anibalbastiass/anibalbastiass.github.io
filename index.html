@@ -100,7 +100,7 @@
             </h1>
 
             <p class="text-lg text-ink-secondary max-w-2xl leading-relaxed text-pretty">
-              I&#39;m <strong class="text-ink-primary font-semibold">Aníbal Bastías Soto</strong> — with over 12 years building native Android applications, Kotlin Multiplatform &amp; Compose Multiplatform systems, and full-stack TypeScript (Node.js) and AWS cloud services across distributed teams in the USA, Chile, Canada, and Australia. I focus deeply on <strong class="text-ink-primary font-medium">Product</strong>, <strong class="text-ink-primary font-medium">Engineering Excellence</strong>, and <strong class="text-ink-primary font-medium">AI-Driven Development</strong>—optimizing delivery across every level of engineering and product, from technical RFCs and architecture to rapid prototyping and production scale.
+              I&#39;m <strong class="text-ink-primary font-semibold">Aníbal Bastías Soto</strong> — with over <span class="exp-years">12</span> years building native Android applications, Kotlin Multiplatform &amp; Compose Multiplatform systems, and full-stack TypeScript (Node.js) and AWS cloud services across distributed teams in the USA, Chile, Canada, and Australia. I focus deeply on <strong class="text-ink-primary font-medium">Product</strong>, <strong class="text-ink-primary font-medium">Engineering Excellence</strong>, and <strong class="text-ink-primary font-medium">AI-Driven Development</strong>—optimizing delivery across every level of engineering and product, from technical RFCs and architecture to rapid prototyping and production scale.
             </p>
 
             <!-- 3-Pillar Engineering & Product Focus -->
@@ -146,7 +146,7 @@
               <div class="grid grid-cols-2 gap-3">
                 <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1">
                   <span class="font-mono text-xs text-ink-muted">EXPERIENCE</span>
-                  <span class="font-display text-2xl font-bold text-ink-primary tabular-nums">12+ Years</span>
+                  <span class="font-display text-2xl font-bold text-ink-primary tabular-nums"><span class="exp-years">12</span>+ Years</span>
                   <span class="text-xs text-ink-secondary">Android, KMP &amp; Cloud</span>
                 </div>
                 <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1">
@@ -434,7 +434,7 @@
         <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col gap-10">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div class="flex flex-col gap-2">
-              <span class="font-mono text-xs text-blue-signal uppercase tracking-wider">Career Timeline · 12+ Years</span>
+              <span class="font-mono text-xs text-blue-signal uppercase tracking-wider">Career Timeline · <span class="exp-years">12</span>+ Years</span>
               <h2 class="font-display text-3xl lg:text-4xl font-bold text-ink-primary">Engineering Leadership &amp; Impact</h2>
             </div>
             <a href="https://www.linkedin.com/in/anibalbastias" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-mono text-ink-secondary hover:text-ink-primary transition-colors">
@@ -809,17 +809,23 @@
   </div>
   <script>
     (function () {
-      var el = document.getElementById('gc-tenure');
-      if (!el) return;
       var now = new Date();
-      var totalMonths = (now.getFullYear() - 2022) * 12 + (now.getMonth() - 4) + 1;
-      if (totalMonths < 1) return;
-      var yrs = Math.floor(totalMonths / 12);
-      var mos = totalMonths % 12;
-      var parts = [];
-      if (yrs > 0) parts.push(yrs + (yrs === 1 ? ' yr' : ' yrs'));
-      if (mos > 0) parts.push(mos + (mos === 1 ? ' mo' : ' mos'));
-      el.textContent = 'Current · ' + parts.join(' ');
+      var el = document.getElementById('gc-tenure');
+      if (el) {
+        var totalMonths = (now.getFullYear() - 2022) * 12 + (now.getMonth() - 4) + 1;
+        if (totalMonths >= 1) {
+          var yrs = Math.floor(totalMonths / 12);
+          var mos = totalMonths % 12;
+          var parts = [];
+          if (yrs > 0) parts.push(yrs + (yrs === 1 ? ' yr' : ' yrs'));
+          if (mos > 0) parts.push(mos + (mos === 1 ? ' mo' : ' mos'));
+          el.textContent = 'Current · ' + parts.join(' ');
+        }
+      }
+      var expYears = Math.max(12, now.getFullYear() - 2014);
+      document.querySelectorAll('.exp-years').forEach(function (node) {
+        node.textContent = String(expYears);
+      });
     })();
   </script>
 </body>
