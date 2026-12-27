@@ -1,295 +1,752 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Anibal Bastias's Portfolio</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aníbal Bastías Soto — Android &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Aníbal Bastías Soto — Android &amp; Full-Stack Engineer specializing in Kotlin Multiplatform, Compose Multiplatform, TypeScript/Node.js, AWS, and AI-driven engineering.">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0E14',
+            carbon: '#131822',
+            'carbon-elevated': '#1A2130',
+            'hairline': '#252E40',
+            'ink-primary': '#F1F5F9',
+            'ink-secondary': '#94A3B8',
+            'ink-muted': '#94A3B8',
+            'blue-signal': '#60A5FA',
+            'blue-soft': '#DBEAFE',
+            'cobalt-deep': '#101D36',
+            'android-mint': '#3DDC84',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .bg-grid-tactile {
+      background-image: linear-gradient(to right, rgba(37, 46, 64, 0.35) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(37, 46, 64, 0.35) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
 </head>
+<body class="bg-obsidian text-ink-primary font-sans antialiased selection:bg-blue-signal selection:text-obsidian">
+  <div class="min-h-screen flex flex-col bg-grid-tactile">
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 border-b border-hairline bg-obsidian/95 backdrop-blur">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 h-16 flex items-center justify-between gap-6">
+        <a href="#top" class="flex items-center gap-3 group">
+          <span class="w-9 h-9 rounded-lg bg-carbon-elevated border border-hairline flex items-center justify-center font-mono text-sm font-semibold text-blue-signal group-hover:border-blue-signal transition-colors">ABS</span>
+          <span class="font-display font-semibold text-base tracking-tight text-ink-primary">Aníbal Bastías Soto</span>
+        </a>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-7 text-sm text-ink-secondary">
+          <a href="#flagships" class="hover:text-ink-primary transition-colors">Flagship Work</a>
+          <a href="#repositories" class="hover:text-ink-primary transition-colors">Open Source</a>
+          <a href="#career" class="hover:text-ink-primary transition-colors">Experience</a>
+          <a href="#credentials" class="hover:text-ink-primary transition-colors">Education &amp; Skills</a>
+          <a href="#media" class="hover:text-ink-primary transition-colors">Media &amp; Socials</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="https://github.com/anibalbastiass" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block px-3.5 py-2 rounded-lg border border-hairline bg-carbon text-xs font-mono text-ink-secondary hover:text-ink-primary hover:border-ink-muted transition-colors">
+            github.com/anibalbastiass
+          </a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-signal text-obsidian text-sm font-semibold hover:bg-blue-soft transition-colors">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </header>
 
-<body>
-<div id="mobile-menu-open" class="shadow-large">
-    <i class="fa fa-bars" aria-hidden="true"></i>
-</div>
-<!-- End #mobile-menu-toggle -->
-<header>
-    <div id="mobile-menu-close">
-        <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-    </div>
-    <ul id="menu" class="shadow">
-        <li>
-            <a href="#about">About</a>
-        </li>
-        <li>
-            <a href="#experience">Experience</a>
-        </li>
-        <li>
-            <a href="#education">Education</a>
-        </li>
-        <li>
-            <a href="#projects">Projects</a>
-        </li>
-        <li>
-            <a href="#skills">Skills</a>
-        </li>
-        <li>
-            <a href="#contact">Contact</a>
-        </li>
-    </ul>
-</header>
-<!-- End header -->
-
-<div id="lead">
-    <div id="lead-content">
-        <h1>Anibal Bastias Soto</h1>
-        <h2>Senior Android Developer</h2>
-        <a href="#" class="btn-rounded-white">Download Resume</a>
-    </div>
-    <!-- End #lead-content -->
-
-    <div id="lead-overlay"></div>
-
-    <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-    </div>
-    <!-- End #lead-down -->
-</div>
-<!-- End #lead -->
-
-<div id="about">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4">
-                <h2 class="heading">About Me</h2>
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section class="border-b border-hairline bg-obsidian/90">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2.5 self-start px-3.5 py-1.5 rounded-full bg-carbon-elevated border border-hairline text-xs font-mono text-ink-secondary">
+              <span class="w-2 h-2 rounded-full bg-android-mint shrink-0"></span>
+              <span>Android &amp; Full-Stack Engineer · Kotlin Multiplatform · TypeScript / Node.js · AWS · @GameChanger · Marietta, GA 🇺🇸🇨🇱</span>
             </div>
-            <div class="col-md-8">
-                <p>
-                    Software Engineer with 9+ work experience years, last 6 years working on Android native apps.
-                    Working projects in Telecommunications, Education, Casino, Hiring, Retail, Banking, Gamers Social
-                    Network, Financial portals, Audio/Video Streaming apps available in Google Play Store.
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink-primary text-balance leading-tight">
+              Product-obsessed engineering, built with excellence &amp; AI-driven velocity.
+            </h1>
+
+            <p class="text-lg text-ink-secondary max-w-2xl leading-relaxed text-pretty">
+              I&#39;m <strong class="text-ink-primary font-semibold">Aníbal Bastías Soto</strong> — with over 12 years building native Android applications, Kotlin Multiplatform &amp; Compose Multiplatform systems, and full-stack TypeScript (Node.js) and AWS cloud services across distributed teams in the USA, Chile, Canada, and Australia. I focus deeply on <strong class="text-ink-primary font-medium">Product</strong>, <strong class="text-ink-primary font-medium">Engineering Excellence</strong>, and <strong class="text-ink-primary font-medium">AI-Driven Development</strong>—optimizing delivery across every level of engineering and product, from technical RFCs and architecture to rapid prototyping and production scale.
+            </p>
+
+            <!-- 3-Pillar Engineering & Product Focus -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <div class="rounded-xl bg-carbon border border-hairline p-3.5 flex flex-col gap-1">
+                <span class="font-mono text-xs text-blue-signal">01 · PRODUCT</span>
+                <span class="text-xs text-ink-secondary leading-relaxed">User-centered execution from discovery to production impact.</span>
+              </div>
+              <div class="rounded-xl bg-carbon border border-hairline p-3.5 flex flex-col gap-1">
+                <span class="font-mono text-xs text-android-mint">02 · EXCELLENCE</span>
+                <span class="text-xs text-ink-secondary leading-relaxed">Clean Architecture, modularization, TDD &amp; observability.</span>
+              </div>
+              <div class="rounded-xl bg-carbon border border-hairline p-3.5 flex flex-col gap-1">
+                <span class="font-mono text-xs text-blue-signal">03 · AI-DRIVEN</span>
+                <span class="text-xs text-ink-secondary leading-relaxed">Claude Code &amp; AI workflows accelerating every engineering tier.</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#flagships" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-blue-signal text-obsidian font-semibold text-sm hover:bg-blue-soft transition-colors">
+                <span>Explore Flagship Systems</span>
+                <span class="material-symbols-outlined text-lg">arrow_downward</span>
+              </a>
+              <a href="mailto:anibal.bastias@gmail.com" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-carbon-elevated border border-hairline text-ink-primary font-medium text-sm hover:border-blue-signal transition-colors">
+                <span class="material-symbols-outlined text-lg text-blue-signal">mail</span>
+                <span>anibal.bastias@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Tactile Identity & Systems Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col gap-6 shadow-2xl">
+              <div class="flex items-center gap-5">
+                <img src="images/profile.jpg" alt="Portrait of Aníbal Bastías Soto" class="w-24 h-24 rounded-xl object-cover border border-hairline shrink-0 bg-carbon-elevated">
+                <div class="flex flex-col gap-1.5">
+                  <span class="font-mono text-xs text-android-mint uppercase tracking-wider">Principal Craft Profile</span>
+                  <h2 class="font-display text-xl font-bold text-ink-primary">Aníbal Bastías Soto</h2>
+                  <p class="text-sm text-ink-secondary">Marietta, GA · Product, Excellence &amp; AI</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1">
+                  <span class="font-mono text-xs text-ink-muted">EXPERIENCE</span>
+                  <span class="font-display text-2xl font-bold text-ink-primary tabular-nums">12+ Years</span>
+                  <span class="text-xs text-ink-secondary">Android, KMP &amp; Cloud</span>
+                </div>
+                <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1">
+                  <span class="font-mono text-xs text-ink-muted">DISTRIBUTED TEAMS</span>
+                  <span class="font-display text-2xl font-bold text-ink-primary">4 Countries</span>
+                  <span class="text-xs text-ink-secondary">USA · Chile · CA · AU</span>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-obsidian border border-hairline p-4 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between text-xs font-mono text-ink-muted">
+                  <span>CORE ARCHITECTURE STACK</span>
+                  <span class="text-blue-signal">PRODUCTION</span>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded bg-carbon-elevated border border-hairline font-mono text-xs text-ink-primary">Kotlin Multiplatform</span>
+                  <span class="px-2.5 py-1 rounded bg-carbon-elevated border border-hairline font-mono text-xs text-ink-primary">Compose Multiplatform</span>
+                  <span class="px-2.5 py-1 rounded bg-carbon-elevated border border-hairline font-mono text-xs text-ink-primary">Jetpack Compose</span>
+                  <span class="px-2.5 py-1 rounded bg-carbon-elevated border border-hairline font-mono text-xs text-ink-primary">TypeScript / Node.js</span>
+                  <span class="px-2.5 py-1 rounded bg-carbon-elevated border border-hairline font-mono text-xs text-ink-primary">AWS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Featured Projects -->
+      <section id="flagships" class="py-16 lg:py-20 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-mono text-xs text-blue-signal uppercase tracking-wider">Flagship Featured Projects</span>
+              <h2 class="font-display text-3xl lg:text-4xl font-bold text-ink-primary">Multiplatform Products in Production</h2>
+            </div>
+            <p class="text-sm text-ink-secondary max-w-md">
+              End-to-end systems combining shared Kotlin Multiplatform cores, native platform widgets, and cloud backends.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+            <!-- Flagship 1: ABS Smart Home -->
+            <article class="rounded-2xl bg-carbon border border-hairline overflow-hidden flex flex-col h-full group hover:border-blue-signal/60 transition-colors">
+              <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-obsidian via-carbon-elevated to-cobalt-deep border-b border-hairline p-6 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-android-mint"></span>
+                    <span class="font-mono text-xs text-ink-primary">ABS Smart Home · Unified IoT Hub</span>
+                  </div>
+                  <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian/80 border border-hairline text-android-mint">5 ECOSYSTEMS ONLINE</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2.5 my-3">
+                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
+                    <div class="flex items-center justify-between text-android-mint">
+                      <span class="material-symbols-outlined text-lg">lightbulb</span>
+                      <span class="font-mono text-[10px]">CLIP v2</span>
+                    </div>
+                    <span class="font-display text-xs font-semibold text-ink-primary">Philips Hue</span>
+                    <span class="font-mono text-[11px] text-ink-secondary">Warm · 78%</span>
+                  </div>
+                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
+                    <div class="flex items-center justify-between text-blue-signal">
+                      <span class="material-symbols-outlined text-lg">thermostat</span>
+                      <span class="font-mono text-[10px]">SDM API</span>
+                    </div>
+                    <span class="font-display text-xs font-semibold text-ink-primary">Google Nest</span>
+                    <span class="font-mono text-[11px] text-ink-secondary">71°F · ECO</span>
+                  </div>
+                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
+                    <div class="flex items-center justify-between text-android-mint">
+                      <span class="material-symbols-outlined text-lg">blinds</span>
+                      <span class="font-mono text-[10px]">BLE GATT</span>
+                    </div>
+                    <span class="font-display text-xs font-semibold text-ink-primary">SwitchBot</span>
+                    <span class="font-mono text-[11px] text-ink-secondary">Curtains · 85%</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between rounded-lg bg-obsidian/80 border border-hairline px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
+                  <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-blue-signal">videocam</span> Ring RTSP + Blink Armed</span>
+                  <span class="text-ink-primary">Glance · WidgetKit · KMP</span>
+                </div>
+              </div>
+              <div class="p-8 flex flex-col flex-1 justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-4">
+                    <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-android-mint">IoT · KMP · Compose Multiplatform</span>
+                    <span class="font-mono text-xs text-ink-muted">Android · iOS · Desktop · Web</span>
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Smart Home (ABS Home Manager)</h3>
+                  <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
+                    Unified Smart Home IoT platform built with Kotlin Multiplatform &amp; Compose Multiplatform (Android, iOS, Desktop, Web Simulator) + native Jetpack Glance &amp; iOS WidgetKit suites unifying Philips Hue, SwitchBot, Google Nest, Ring, and Amazon Blink.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Jetpack Glance</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">iOS WidgetKit</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Philips Hue</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">SwitchBot</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Google Nest / Ring / Blink</span>
+                  </div>
+                </div>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
+                  <a href="https://anibalbastiass.github.io/abs-home-manager/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
+                    <span>Launch Live Showcase</span>
+                    <span class="material-symbols-outlined text-base">open_in_new</span>
+                  </a>
+                  <span class="font-mono text-xs text-ink-muted truncate">anibalbastiass.github.io/abs-home-manager</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Flagship 2: ABS Cart Linker -->
+            <article class="rounded-2xl bg-carbon border border-hairline overflow-hidden flex flex-col h-full group hover:border-blue-signal/60 transition-colors">
+              <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-obsidian via-cobalt-deep to-carbon-elevated border-b border-hairline p-6 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-blue-signal"></span>
+                    <span class="font-mono text-xs text-ink-primary">ABS Cart Linker · :retailer-sdk</span>
+                  </div>
+                  <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian/80 border border-hairline text-blue-signal">FLY.IO · KMP</span>
+                </div>
+                <div class="grid grid-cols-12 gap-2.5 my-3 items-center">
+                  <div class="col-span-5 rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1.5">
+                    <span class="font-mono text-[10px] text-blue-signal uppercase">Cookidoo Share</span>
+                    <span class="font-mono text-[11px] text-ink-primary">500g unsalted butter</span>
+                    <span class="font-mono text-[11px] text-ink-secondary">2 lb cherry tomatoes</span>
+                    <span class="font-mono text-[11px] text-ink-secondary">1 tbsp olive oil</span>
+                  </div>
+                  <div class="col-span-2 flex flex-col items-center justify-center text-android-mint gap-1">
+                    <span class="material-symbols-outlined text-xl">arrow_forward</span>
+                    <span class="font-mono text-[10px]">SDK</span>
+                  </div>
+                  <div class="col-span-5 grid grid-cols-2 gap-1.5">
+                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
+                      <span class="font-display text-xs font-semibold text-ink-primary block">Kroger</span>
+                      <span class="font-mono text-[10px] text-android-mint">Cart Ready</span>
+                    </div>
+                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
+                      <span class="font-display text-xs font-semibold text-ink-primary block">Walmart</span>
+                      <span class="font-mono text-[10px] text-blue-signal">Catalog</span>
+                    </div>
+                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
+                      <span class="font-display text-xs font-semibold text-ink-primary block">DoorDash</span>
+                      <span class="font-mono text-[10px] text-android-mint">CLI Sync</span>
+                    </div>
+                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
+                      <span class="font-display text-xs font-semibold text-ink-primary block">Uber Eats</span>
+                      <span class="font-mono text-[10px] text-blue-signal">Assistant</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between rounded-lg bg-obsidian/80 border border-hairline px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
+                  <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-android-mint">shopping_cart_checkout</span> Quantities Preserved · Pre-Checkout Review</span>
+                  <span class="text-ink-primary">Android · iOS</span>
+                </div>
+              </div>
+              <div class="p-8 flex flex-col flex-1 justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-4">
+                    <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-blue-signal">Commerce · KMP · Fly.io</span>
+                    <span class="font-mono text-xs text-ink-muted">:retailer-sdk · JVM · Python</span>
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Cart Linker (ABS Thermomix Linker)</h3>
+                  <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
+                    Cross-platform Kotlin Multiplatform &amp; Compose Multiplatform app + modular <code class="font-mono text-ink-primary">:retailer-sdk</code> and Kotlin/JVM &amp; Python backends on Fly.io bridging Cookidoo meal-plan ingredient lists directly into US grocery carts across Kroger, Walmart, DoorDash, and Uber Eats.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">:retailer-sdk</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Kotlin/JVM &amp; Python</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Fly.io</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Kroger · Walmart · DoorDash · Uber Eats</span>
+                  </div>
+                </div>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
+                  <a href="https://anibalbastiass.github.io/abs-thermomix-linker/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
+                    <span>Launch Live Showcase</span>
+                    <span class="material-symbols-outlined text-base">open_in_new</span>
+                  </a>
+                  <span class="font-mono text-xs text-ink-muted truncate">anibalbastiass.github.io/abs-thermomix-linker</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Open-Source Android Repositories -->
+      <section id="repositories" class="py-16 lg:py-20 border-b border-hairline bg-obsidian/95">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-mono text-xs text-android-mint uppercase tracking-wider">Open-Source Engineering</span>
+              <h2 class="font-display text-3xl lg:text-4xl font-bold text-ink-primary">Selected Android Repositories</h2>
+            </div>
+            <a href="https://github.com/anibalbastiass" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-mono text-ink-secondary hover:text-ink-primary transition-colors">
+              <span>View all on GitHub</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-6 gap-5 items-stretch">
+            <!-- Repo 1 (Span 3) -->
+            <a href="https://github.com/anibalbastiass/android.anibalbastias.moviesapp" target="_blank" rel="noopener noreferrer" class="md:col-span-3 rounded-xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-5 hover:border-android-mint/60 transition-colors h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-android-mint">folder_code</span>
+                  <span class="material-symbols-outlined text-ink-muted text-lg">north_east</span>
+                </div>
+                <h3 class="font-mono text-base font-semibold text-ink-primary">android.anibalbastias.moviesapp</h3>
+                <p class="text-sm text-ink-secondary leading-relaxed">
+                  Production-grade reference app implementing MVVM, Jetpack Compose, Paging 3, Dagger Hilt, multi-module architecture, and Certificate Pinning.
                 </p>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- End #about -->
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">MVVM</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Jetpack Compose</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Paging 3</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Dagger Hilt</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Certificate Pinning</span>
+              </div>
+            </a>
 
-<div id="experience" class="background-alt">
-    <h2 class="heading">Experience</h2>
-    <div id="experience-timeline">
-        <div data-date="December 2019 – Now">
-            <h3>Senior Android Developer</h3>
-            <h4>Mobdev (Scotiabank Chile)</h4>
-            <p>
-                Senior Software Engineer (Android) assigned to the team in charge of implementing Scotiabank GO
-                Application Term Deposit. Responsible for maintaining, innovating and implementing new functionalities
-                and proposing new architectures to refactor monolithic application to dynamically modulate it according
-                to demand.
-
-            <ul>
-                <li>Presentation of Kotlin Coroutines to Scotiabank team</li>
-                <li>Study and presentation on Coroutines Flow for JavaRx replacement.</li>
-                <li>TDD: Unit tests (Mockito) and Instrumentation Test (Robolectric)</li>
-                <li>Test coverage with Jacoco</li>
-                <li>Dagger dependencies Injection</li>
-                <li>Generation of new features through MVI and MVVM</li>
-                <li>Work methodology in Scrum.</li>
-            </ul>
-
-            </p>
-        </div>
-
-        <div data-date="September 2015 – September 2016">
-            <h3>Employer Name</h3>
-            <h4>Job Title</h4>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat laoreet
-                urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget efficitur libero. Morbi
-                dapibus porta quam laoreet placerat.
-            </p>
-        </div>
-
-        <div data-date="September 2015 – September 2016">
-            <h3>Employer Name</h3>
-            <h4>Job Title</h4>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat laoreet
-                urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget efficitur libero. Morbi
-                dapibus porta quam laoreet placerat.
-            </p>
-        </div>
-    </div>
-</div>
-<!-- End #experience -->
-
-<div id="education">
-    <h2 class="heading">Education</h2>
-    <div class="education-block">
-        <div class="project-image">
-            <img src="images/usm_logo.jpg"/>
-        </div>
-        <h2>Federico Santa Maria Technical University</h2>
-        <span class="education-date">Mar 2010 - Dec 2015</span>
-        <h3>Computer Engineering, Bachelor's Science</h3>
-        <br><br>
-        <p>
-            Lorem ipsum dolor sit amet,
-        <ul>
-            <li>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            </li>
-            <li>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            </li>
-            <li>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            </li>
-        </ul>
-        </p>
-    </div>
-    <!-- End .education-block -->
-</div>
-<!-- End #education -->
-
-<div id="projects" class="background-alt">
-    <h2 class="heading">Projects</h2>
-    <div class="container">
-        <div class="row">
-            <div class="project shadow-large">
-                <div class="project-image">
-                    <img src="images/project.jpg"/>
+            <!-- Repo 2 (Span 3) -->
+            <a href="https://github.com/anibalbastiass/android.vuro.dualcamera" target="_blank" rel="noopener noreferrer" class="md:col-span-3 rounded-xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-5 hover:border-android-mint/60 transition-colors h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-android-mint">photo_camera</span>
+                  <span class="material-symbols-outlined text-ink-muted text-lg">north_east</span>
                 </div>
-                <!-- End .project-image -->
-                <div class="project-info">
-                    <h3>Project Name Here</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat
-                        laoreet urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget
-                        efficitur libero. Morbi dapibus porta quam laoreet placerat.
-                    </p>
-                    <a href="#">View Project</a>
-                </div>
-                <!-- End .project-info -->
-            </div>
-            <!-- End .project -->
-
-            <div class="project shadow-large">
-                <div class="project-image">
-                    <img src="images/project.jpg"/>
-                </div>
-                <!-- End .project-image -->
-                <div class="project-info">
-                    <h3>Project Name Here</h3>
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat
-                        laoreet urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget
-                        efficitur libero. Morbi dapibus porta quam laoreet placerat.
-                    </p>
-                    <a href="#">View Project</a>
-                </div>
-                <!-- End .project-info -->
-            </div>
-            <!-- End .project -->
-        </div>
-    </div>
-</div>
-<!-- End #projects -->
-
-<div id="skills">
-    <h2 class="heading">Skills</h2>
-    <ul>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Ruby</li>
-        <li>Go</li>
-        <li>Node.js</li>
-        <li>AngularJs</li>
-        <li>React</li>
-        <li>Elixir</li>
-        <li>Java</li>
-        <li>C</li>
-        <li>C#</li>
-        <li>C++</li>
-        <li>Ruby on Rails</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Ruby</li>
-        <li>Go</li>
-        <li>Node.js</li>
-        <li>AngularJs</li>
-        <li>React</li>
-        <li>Elixir</li>
-        <li>Java</li>
-        <li>C</li>
-        <li>C#</li>
-        <li>C++</li>
-        <li>Ruby on Rails</li>
-    </ul>
-</div>
-<!-- End #skills -->
-
-<div id="contact">
-    <h2>Get in Touch</h2>
-    <div id="contact-form">
-        <form method="POST" action="https://formspree.io/anibal.bastias@gmail.com">
-            <input type="hidden" name="_subject" value="[Anibal Bastias's Github.io]"/>
-            <input type="email" name="_replyto" placeholder="Your email" required>
-            <textarea name="message" placeholder="Your message" required></textarea>
-            <button type="submit">Send</button>
-        </form>
-    </div>
-    <!-- End #contact-form -->
-</div>
-<!-- End #contact -->
-
-<footer>
-    <div class="container">
-        <div class="row">
-            <div class="col-sm-5 copyright">
-                <p>
-                    Copyright &copy; 2020 Anibal Bastias Soto
+                <h3 class="font-mono text-base font-semibold text-ink-primary">android.vuro.dualcamera</h3>
+                <p class="text-sm text-ink-secondary leading-relaxed">
+                  Dual real-time camera capture pipeline engineered with Kotlin Coroutines and Android Dynamic Feature modules.
                 </p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Dual Camera</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Kotlin Coroutines</span>
+                <span class="px-2 py-0.5 rounded bg-carbon-elevated font-mono text-xs text-ink-secondary">Dynamic Features</span>
+              </div>
+            </a>
+
+            <!-- Repo 3 (Span 2) -->
+            <a href="https://github.com/anibalbastiass/AAD-Prepare-Exam" target="_blank" rel="noopener noreferrer" class="md:col-span-2 rounded-xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 hover:border-blue-signal/60 transition-colors h-full">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-blue-signal">school</span>
+                  <span class="material-symbols-outlined text-ink-muted text-lg">north_east</span>
+                </div>
+                <h3 class="font-mono text-sm font-semibold text-ink-primary">AAD-Prepare-Exam</h3>
+                <p class="text-sm text-ink-secondary">Associate Android Developer Certification Prep Guide.</p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted">Certification · Guide</span>
+            </a>
+
+            <!-- Repo 4 (Span 2) -->
+            <a href="https://github.com/anibalbastiass/android.sgo.foreignexchange" target="_blank" rel="noopener noreferrer" class="md:col-span-2 rounded-xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 hover:border-blue-signal/60 transition-colors h-full">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-blue-signal">currency_exchange</span>
+                  <span class="material-symbols-outlined text-ink-muted text-lg">north_east</span>
+                </div>
+                <h3 class="font-mono text-sm font-semibold text-ink-primary">android.sgo.foreignexchange</h3>
+                <p class="text-sm text-ink-secondary">Real-time FX tracker built with Kotlin Coroutines.</p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted">Fintech · Coroutines</span>
+            </a>
+
+            <!-- Repo 5 (Span 2) -->
+            <a href="https://github.com/anibalbastiass/android.anibalbastias.uikit-compose" target="_blank" rel="noopener noreferrer" class="md:col-span-2 rounded-xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 hover:border-blue-signal/60 transition-colors h-full">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-blue-signal">widgets</span>
+                  <span class="material-symbols-outlined text-ink-muted text-lg">north_east</span>
+                </div>
+                <h3 class="font-mono text-sm font-semibold text-ink-primary">android.anibalbastias.uikit-compose</h3>
+                <p class="text-sm text-ink-secondary">Reusable Jetpack Compose UI Kit &amp; component library.</p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted">Design System · Compose</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Career Timeline (Full LinkedIn History) -->
+      <section id="career" class="py-16 lg:py-20 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-mono text-xs text-blue-signal uppercase tracking-wider">Career Timeline · 12+ Years</span>
+              <h2 class="font-display text-3xl lg:text-4xl font-bold text-ink-primary">Engineering Leadership &amp; Impact</h2>
             </div>
-            <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
+            <a href="https://www.linkedin.com/in/anibalbastias" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-mono text-ink-secondary hover:text-ink-primary transition-colors">
+              <span>Full LinkedIn Profile</span>
+              <span class="material-symbols-outlined text-base">open_in_new</span>
+            </a>
+          </div>
+
+          <!-- Current Spotlight: GameChanger (4 yrs 8 mos) -->
+          <div class="rounded-2xl bg-carbon border border-blue-signal/40 p-8 flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-hairline">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="px-3 py-1 rounded-full bg-carbon-elevated border border-hairline font-mono text-xs text-android-mint">Current · 4 yrs 8 mos</span>
+                  <span class="font-mono text-xs text-ink-muted">May 2022 – Present · Marietta, GA / New York, NY 🇺🇸</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold text-ink-primary">Android &amp; Full-Stack Engineer @ GameChanger</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Jetpack Compose</span>
+                <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">ReactJS · Node.js</span>
+                <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Amazon IVS · GetStream</span>
+                <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Claude Code AI</span>
+              </div>
             </div>
-            <div class="col-sm-5 social">
-                <ul>
-                    <li>
-                        <a href="https://github.com/anibalbastiass" target="_blank"><i class="fa fa-github"
-                                                                         aria-hidden="true"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://linkedin.com/in/anibalbastias" target="_blank"><i class="fa fa-linkedin"
-                                                                           aria-hidden="true"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/anibal.bastias" target="_blank"><i class="fa fa-facebook"
-                                                                               aria-hidden="true"></i></a>
-                    </li>
-                    <li>
-                        <a href="https://twitter.com/anibal_bastias" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                    </li>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+              <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1.5 h-full">
+                <span class="font-mono text-xs text-blue-signal">Jun 2026 – Present</span>
+                <h4 class="font-display text-sm font-bold text-ink-primary">Android &amp; FullStack Engineer, PreGame</h4>
+                <p class="text-xs text-ink-secondary leading-relaxed">Tech Lead driving ReactJS/Node.js tools, Claude Code AI workflows, Compose migrations, Amazon IVS, GetStream Chat, Datadog &amp; Statsig.</p>
+              </div>
+              <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1.5 h-full">
+                <span class="font-mono text-xs text-ink-muted">May 2025 – Jun 2026</span>
+                <h4 class="font-display text-sm font-bold text-ink-primary">Android Engineer, User Activation &amp; Trust/Safety</h4>
+                <p class="text-xs text-ink-secondary leading-relaxed">Led user activation experiments, onboarding flows, and Trust &amp; Safety platform initiatives (Dec 2025 – Mar 2026).</p>
+              </div>
+              <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1.5 h-full">
+                <span class="font-mono text-xs text-ink-muted">Jul 2022 – May 2025</span>
+                <h4 class="font-display text-sm font-bold text-ink-primary">Android Engineer, Acquisition &amp; Volleyball</h4>
+                <p class="text-xs text-ink-secondary leading-relaxed">Basketball Acquisition &amp; SpikeSquad: scorekeeping, video clipping, TypeScript/AWS IVS backend, Braze SDK, and KMP hackathon.</p>
+              </div>
+              <div class="rounded-xl bg-carbon-elevated border border-hairline p-4 flex flex-col gap-1.5 h-full">
+                <span class="font-mono text-xs text-ink-muted">May 2022 – Jul 2022</span>
+                <h4 class="font-display text-sm font-bold text-ink-primary">Android Engineer, Video Streaming</h4>
+                <p class="text-xs text-ink-secondary leading-relaxed">BitSquad: shipped livestream features with Reactor (MVI), Kotlin, RxJava, Dagger, and Amazon IVS Broadcast.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prior Roles Timeline Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">Oct 2021 – Apr 2022</span>
+                  <span class="font-mono text-xs text-ink-muted">Atlanta, GA 🇺🇸</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">Android Architect - SME @ Enhance IT</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Architected enterprise Android training curriculum, conducted mock interviews &amp; live-coding assessments, and resolved production bottlenecks across US client deployments.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">Architecture Advisory · Mentorship</span>
+            </div>
+
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">Nov 2020 – Oct 2021</span>
+                  <span class="font-mono text-xs text-ink-muted">New York, NY (Remote)</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">Senior Android Engineer @ CardFlight</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Built a standalone POS financial transaction Android library from scratch using Kotlin, Coroutines/Flow, Clean Architecture, GitHub Actions CI/CD, and published .aar artifacts.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">POS SDK · Detekt · Dokka · .aar</span>
+            </div>
+
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">Jun 2020 – Nov 2020</span>
+                  <span class="font-mono text-xs text-ink-muted">Arlington, VA (Remote)</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">Senior Android Engineer @ SweatWorks</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Led native Android engineering for 24&#34; interactive fitness displays integrating BLE &amp; ANT+ wireless sensor protocols, MVI with Atomic Design, and Fastlane CD.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">BLE · ANT+ · MVI · Fastlane</span>
+            </div>
+
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">Dec 2019 – Jun 2020</span>
+                  <span class="font-mono text-xs text-ink-muted">Santiago, Chile 🇨🇱</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">Senior Android Developer @ Mobdev / Scotiabank Chile</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Modernized Scotiabank GO Term Deposit retail banking app with dynamic feature modules, Kotlin Coroutines &amp; Flow, MockK/Espresso TDD, and MVI/MVVM.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">Modularization · Coroutines · TDD</span>
+            </div>
+
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">Sep 2017 – Oct 2019</span>
+                  <span class="font-mono text-xs text-ink-muted">Chile &amp; Australia 🇨🇱🇦🇺</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">Mobile Developer @ carsales.com.au</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Engineered multi-brand auto-marketplace apps (Chileautos, Demotores, Soloautos, Autogate) with MVP/MVVM modularization, shared libraries, and Jenkins CI.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">Multi-Brand · MVP/MVVM · Jenkins</span>
+            </div>
+
+            <div class="rounded-2xl bg-carbon border border-hairline p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-blue-signal">2010 – Aug 2017</span>
+                  <span class="font-mono text-xs text-ink-muted">Chile 🇨🇱</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-ink-primary">AltaVoz S.A., Gamer App &amp; Early Engineering</h3>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  Android media streaming with ExoPlayer (Play FM, Sonar FM, T13), social gaming at Gamer App, Moblox.io, Jumpitt, Inexcell, USM Lab Assistant, and Codelco/ENTEL internships.
+                </p>
+              </div>
+              <span class="font-mono text-xs text-ink-muted pt-3 border-t border-hairline">ExoPlayer · Clean Arch · Early Mobile</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education, Courses & Full-Stack Competencies -->
+      <section id="credentials" class="py-16 lg:py-20 border-b border-hairline bg-obsidian/95">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col gap-10">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-xs text-android-mint uppercase tracking-wider">Background &amp; Credentials</span>
+            <h2 class="font-display text-3xl lg:text-4xl font-bold text-ink-primary">Education, Courses &amp; Technical Skills</h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Education & Honors -->
+            <div class="lg:col-span-4 rounded-2xl bg-carbon border border-hairline p-7 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-blue-signal">school</span>
+                  <h3 class="font-display text-xl font-bold text-ink-primary">Education</h3>
+                </div>
+                <div class="flex flex-col gap-4 divide-y divide-hairline">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-xs text-blue-signal">2010 – 2021</span>
+                    <h4 class="font-semibold text-sm text-ink-primary">Federico Santa María Technical University (UTFSM)</h4>
+                    <p class="text-xs text-ink-secondary">Bachelor&#39;s Degree in Information Technology, Software Engineering</p>
+                  </div>
+                  <div class="pt-4 flex flex-col gap-1">
+                    <span class="font-mono text-xs text-ink-muted">2006 – 2010</span>
+                    <h4 class="font-semibold text-sm text-ink-primary">Federico Santa María Technical University (UTFSM)</h4>
+                    <p class="text-xs text-ink-secondary">Telematics Engineering</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-hairline flex flex-col gap-2">
+                <span class="font-mono text-xs text-ink-muted uppercase">Honors &amp; Awards</span>
+                <p class="text-xs text-ink-secondary leading-relaxed">
+                  AngelHack Santiago (2013) · XX Feria de Software (2012) · Ringer Project Web Dev · Curso Windows Phone Básico · Escuela de Verano Universidad de Chile (2005)
+                </p>
+              </div>
+            </div>
+
+            <!-- Certifications, Courses & Languages -->
+            <div class="lg:col-span-4 rounded-2xl bg-carbon border border-hairline p-7 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-5">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-android-mint">verified</span>
+                  <h3 class="font-display text-xl font-bold text-ink-primary">Courses &amp; Certifications</h3>
+                </div>
+                <ul class="flex flex-col gap-3 text-sm text-ink-secondary">
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-base text-blue-signal mt-0.5">check_circle</span>
+                    <span>Android Unit Testing and Test Driven Development</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-base text-blue-signal mt-0.5">check_circle</span>
+                    <span>Algorithms Problem Solving Certification</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-base text-blue-signal mt-0.5">check_circle</span>
+                    <span>Java Certification</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-base text-blue-signal mt-0.5">check_circle</span>
+                    <span>English Proficiency Coursework (90+ Hours Certified)</span>
+                  </li>
                 </ul>
+              </div>
+
+              <div class="pt-4 border-t border-hairline flex items-center justify-between gap-2 text-xs font-mono">
+                <span class="text-ink-muted">LANGUAGES</span>
+                <span class="text-ink-primary text-right">English (Full Professional) · Spanish (Native)</span>
+              </div>
             </div>
+
+            <!-- Core Technical Competencies -->
+            <div class="lg:col-span-4 rounded-2xl bg-carbon border border-hairline p-7 flex flex-col gap-5 h-full">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-blue-signal">memory</span>
+                <h3 class="font-display text-xl font-bold text-ink-primary">Core Competencies</h3>
+              </div>
+
+              <div class="flex flex-col gap-4 text-xs">
+                <div class="flex flex-col gap-1.5">
+                  <span class="font-mono text-ink-muted uppercase">Mobile &amp; Architecture</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Kotlin</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Jetpack Compose</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">KMP</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Coroutines &amp; Flow</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Dagger Hilt</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Room · Paging 3</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <span class="font-mono text-ink-muted uppercase">Web, Cloud &amp; Real-Time</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">ReactJS</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">TypeScript · Node.js</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">PostgreSQL · Redis</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Docker · AWS</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Amazon IVS</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">GetStream · Braze</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <span class="font-mono text-ink-muted uppercase">Observability &amp; AI Workflows</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Datadog RUM &amp; APM</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Statsig A/B</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">GitHub Actions</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">Claude Code</span>
+                    <span class="px-2 py-0.5 rounded bg-carbon-elevated border border-hairline font-mono text-ink-primary">AI Automation</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-    </div>
-</footer>
-<!-- End footer -->
+      </section>
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-<script src="js/scripts.min.js"></script>
+      <!-- Media, Socials & Contact -->
+      <section id="media" class="bg-cobalt-deep text-ink-primary border-t border-hairline">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div id="contact" class="lg:col-span-6 flex flex-col gap-6">
+            <span class="font-mono text-xs text-blue-signal uppercase tracking-wider">Get in Touch</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-bold leading-tight text-balance">
+              Open to leadership, advisory &amp; technical collaboration.
+            </h2>
+            <p class="text-base text-ink-secondary max-w-md leading-relaxed">
+              Reach out directly for engineering leadership, Kotlin Multiplatform architecture, or full-stack cloud opportunities.
+            </p>
+            <div class="pt-2">
+              <a href="mailto:anibal.bastias@gmail.com" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-blue-signal text-obsidian font-semibold text-sm hover:bg-blue-soft transition-colors">
+                <span class="material-symbols-outlined text-lg">mail</span>
+                <span>anibal.bastias@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-4">
+            <span class="font-mono text-xs text-ink-secondary uppercase tracking-wider">Media &amp; Socials</span>
+            <div class="divide-y divide-hairline border-t border-b border-hairline">
+              <a href="https://www.youtube.com/@anibalbastiass" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between hover:text-blue-signal transition-colors">
+                <span class="font-medium">YouTube Live Android Coding Session</span>
+                <span class="font-mono text-xs text-ink-secondary">Watch Sessions ↗</span>
+              </a>
+              <a href="https://medium.com/@anibalbastiass" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between hover:text-blue-signal transition-colors">
+                <span class="font-medium">Medium</span>
+                <span class="font-mono text-xs text-ink-secondary">@anibalbastiass ↗</span>
+              </a>
+              <a href="https://github.com/anibalbastiass" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between hover:text-blue-signal transition-colors">
+                <span class="font-medium">GitHub</span>
+                <span class="font-mono text-xs text-ink-secondary">github.com/anibalbastiass ↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/anibalbastias" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between hover:text-blue-signal transition-colors">
+                <span class="font-medium">LinkedIn</span>
+                <span class="font-mono text-xs text-ink-secondary">linkedin.com/in/anibalbastias ↗</span>
+              </a>
+              <a href="https://x.com/anibal_bastias" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between hover:text-blue-signal transition-colors">
+                <span class="font-medium">X</span>
+                <span class="font-mono text-xs text-ink-secondary">@anibal_bastias ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-hairline bg-obsidian py-6">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-ink-muted">
+        <span>Aníbal Bastías Soto · Marietta, GA 🇺🇸🇨🇱</span>
+        <span>https://anibalbastiass.github.io/</span>
+      </div>
+    </footer>
+  </div>
 </body>
-
 </html>
