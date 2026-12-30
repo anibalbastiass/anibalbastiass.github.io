@@ -1,0 +1,30 @@
+name: Capture portfolio documentation previews
+on:
+  push:
+    branches: [preview/flagship-docs-20261230]
+permissions: {}
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: npm install --ignore-scripts playwright-core@1.56.1
+      - run: |
+          node <<'JS'
+          const { chromium } = require('playwright-core');
+          (async () => {
+            const browser = await chromium.launch({channel:'chrome'});
+            const page = await browser.newPage({viewport:{width:1180,height:850}});
+            page.setDefaultTimeout(12000);
+            for (const [name,site,selector] of [['home','abs-home-manager','header.hero'],['cart','abs-thermomix-linker','.heroBanner']]) {
+              const response = await page.goto('https://anibalbastiass.github.io/'+site+'/');
+              console.log(response.status(),await page.title());
+              await page.evaluate(()=>document.fonts.ready);
+              const el = page.locator(selector);
+              const box = await el.boundingBox();
+              const data = await page.screenshot({clip:{x:0,y:box.y+(box.height-540)/2,width:1180,height:540},type:'jpeg',quality:90});
+              for (const chunk of data.toString('base64').match(/.{1,3000}/g)) console.log(name+'-img:'+chunk);
+            }
+            await browser.close();
+          })();
+          JS
