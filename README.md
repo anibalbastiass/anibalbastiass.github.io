@@ -7,8 +7,9 @@ Personal engineering portfolio for **Aníbal Bastías Soto** — Android & Full-
 ## Highlights
 
 - **Flagship Multiplatform Systems**
+  - [**ABS Leaf Recognition**](https://abs-leaf-recognition.web.app/) — Leaf identification, a field journal and plant care reminders built with Compose Multiplatform, Gemini, Firebase and Fly.io.
   - [**ABS Smart Home (ABS Home Manager)**](https://anibalbastiass.github.io/abs-home-manager/) — Unified Smart Home IoT platform built with Kotlin Multiplatform & Compose Multiplatform + Jetpack Glance & iOS WidgetKit suites (Philips Hue, SwitchBot, Google Nest, Ring, Amazon Blink).
-  - [**ABS Cart Linker (ABS Thermomix Linker)**](https://anibalbastiass.github.io/abs-thermomix-linker/) — Cross-platform KMP & Compose Multiplatform app + modular `:retailer-sdk` and Kotlin/JVM & Python backends on Fly.io bridging Cookidoo lists into US grocery carts (Kroger, Walmart, DoorDash, Uber Eats).
+  - [**ABS Cart Linker (ABS Thermomix Linker)**](https://anibalbastiass.github.io/abs-thermomix-linker/) — Cross-platform KMP & Compose Multiplatform app + modular `:retailer-sdk` and Kotlin/JVM & Python backends on Fly.io supporting Kroger cart review, a private DoorDash beta, Walmart product selection and Uber Eats list sharing.
 - **Selected Open-Source Android Repositories** — Curated showcase of MVVM, Jetpack Compose, Coroutines, Dynamic Features, and Certification prep projects.
 - **Career Timeline & Credentials** — Full engineering history with self-hosted company & university logos, Anthropic Claude courses, certifications, and dynamically calculated tenure & experience counters.
 
@@ -21,6 +22,7 @@ Zero build step required — pure static HTML powered by Tailwind CSS (CDN), Goo
 ├── index.html             # Single-page portfolio landing page
 ├── favicon.ico            # Site favicon
 ├── images/
+│   ├── flagships/         # App screenshots and documentation previews
 │   ├── profile.jpg        # Portrait photo
 │   ├── usm_logo.jpg       # UTFSM university logo
 │   └── logos/             # Self-hosted company logos for the career timeline

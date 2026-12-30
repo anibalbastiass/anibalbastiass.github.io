@@ -188,56 +188,64 @@
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-            <!-- Flagship 1: ABS Smart Home -->
-            <article class="rounded-2xl bg-carbon border border-hairline overflow-hidden flex flex-col h-full group hover:border-blue-signal/60 transition-colors">
-              <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-obsidian via-carbon-elevated to-cobalt-deep border-b border-hairline p-6 flex flex-col justify-between">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-android-mint"></span>
-                    <span class="font-mono text-xs text-ink-primary">ABS Smart Home · Unified IoT Hub</span>
+            <!-- Flagship 1: ABS Leaf Recognition -->
+            <article class="lg:col-span-2 rounded-2xl bg-carbon border border-hairline overflow-hidden grid grid-cols-1 lg:grid-cols-2 group hover:border-android-mint/60 transition-colors">
+              <div class="flex items-center justify-center gap-4 sm:gap-6 p-5 sm:p-8 bg-gradient-to-br from-[#103329] to-obsidian">
+                <a href="images/flagships/scan-ai-suggestions.webp" target="_blank" rel="noopener noreferrer" class="block cursor-zoom-in w-[43%] max-w-[200px] rounded-2xl overflow-hidden ring-1 ring-white/20 shadow-xl focus-visible:outline-blue-signal" title="Open full-size screenshot">
+                  <img src="images/flagships/scan-ai-suggestions.webp" alt="Leaf scan with framing guide and AI suggestions" width="600" height="1336" class="block w-full h-auto" loading="lazy" decoding="async">
+                </a>
+                <a href="images/flagships/my-plants-collection.webp" target="_blank" rel="noopener noreferrer" class="block cursor-zoom-in w-[43%] max-w-[200px] rounded-2xl overflow-hidden ring-1 ring-white/20 shadow-xl focus-visible:outline-blue-signal" title="Open full-size screenshot">
+                  <img src="images/flagships/my-plants-collection.webp" alt="My Plants collection with pet safety filter and watering tracker" width="600" height="1336" class="block w-full h-auto" loading="lazy" decoding="async">
+                </a>
+              </div>
+              <div class="min-w-0 p-5 sm:p-8 flex flex-col flex-1 justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-android-mint">AI · KMP · Firebase</span>
+                    <span class="font-mono text-xs text-ink-muted">Android · iOS</span>
                   </div>
-                  <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian/80 border border-hairline text-android-mint">5 ECOSYSTEMS ONLINE</span>
-                </div>
-                <div class="grid grid-cols-3 gap-2.5 my-3">
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-android-mint">
-                      <span class="material-symbols-outlined text-lg">lightbulb</span>
-                      <span class="font-mono text-[10px]">CLIP v2</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">Philips Hue</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">Warm · 78%</span>
-                  </div>
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-blue-signal">
-                      <span class="material-symbols-outlined text-lg">thermostat</span>
-                      <span class="font-mono text-[10px]">SDM API</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">Google Nest</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">71°F · ECO</span>
-                  </div>
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-android-mint">
-                      <span class="material-symbols-outlined text-lg">blinds</span>
-                      <span class="font-mono text-[10px]">BLE GATT</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">SwitchBot</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">Curtains · 85%</span>
+                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Leaf Recognition</h3>
+                  <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
+                    Photograph a leaf to see likely species and the traits behind each suggestion, from its shape to its veins. Save specimens in a field journal, track watering and use Plant Doctor to investigate signs of stress. The Android and iOS apps share a Compose Multiplatform interface and sync collections through Firebase.
+                  </p>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Plant Doctor</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Gemini API</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Firebase</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Fly.io</span>
+                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">KMP · Compose</span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#4285F4]/15 border border-[#4285F4]/40 font-mono text-xs text-[#93C5FD]" title="Developed with Gemini Neon AI workflows">
+                      <svg viewBox="0 0 24 24" class="w-3 h-3 fill-[#4E8CFF] shrink-0" aria-hidden="true"><path d="M12 1C12 7.075 16.925 12 23 12C16.925 12 12 16.925 12 23C12 16.925 7.075 12 1 12C7.075 12 12 7.075 12 1Z"/></svg>
+                      <span>Gemini Neon</span>
+                    </span>
                   </div>
                 </div>
-                <div class="flex items-center justify-between rounded-lg bg-obsidian/80 border border-hairline px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
-                  <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-blue-signal">videocam</span> Ring RTSP + Blink Armed</span>
-                  <span class="text-ink-primary">Glance · WidgetKit · KMP</span>
+                <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
+                  <a href="https://abs-leaf-recognition.web.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
+                    <span>View documentation</span>
+                    <span class="material-symbols-outlined text-base">open_in_new</span>
+                  </a>
+                  <span class="font-mono text-xs text-ink-muted">App screenshots</span>
                 </div>
               </div>
-              <div class="p-8 flex flex-col flex-1 justify-between gap-6">
+            </article>
+
+            <!-- Flagship 2: ABS Smart Home -->
+            <article class="rounded-2xl bg-carbon border border-hairline overflow-hidden flex flex-col h-full group hover:border-blue-signal/60 transition-colors">
+              <div class="bg-obsidian border-b border-hairline">
+                <a href="images/flagships/home.webp" target="_blank" rel="noopener noreferrer" class="block cursor-zoom-in  focus-visible:outline-blue-signal" title="Open full-size screenshot">
+                  <img src="images/flagships/home.webp" alt="Smart Home documentation showing five connected device platforms" width="1180" height="540" class="block w-full h-auto" loading="lazy" decoding="async">
+                </a>
+              </div>
+              <div class="min-w-0 p-5 sm:p-8 flex flex-col flex-1 justify-between gap-6">
                 <div class="flex flex-col gap-4">
-                  <div class="flex items-center justify-between gap-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-android-mint">IoT · KMP · Compose Multiplatform</span>
                     <span class="font-mono text-xs text-ink-muted">Android · iOS · Desktop · Web</span>
                   </div>
-                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Smart Home (ABS Home Manager)</h3>
+                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Smart Home</h3>
                   <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
-                    Unified Smart Home IoT platform built with Kotlin Multiplatform &amp; Compose Multiplatform (Android, iOS, Desktop, Web Simulator) + native Jetpack Glance &amp; iOS WidgetKit suites unifying Philips Hue, SwitchBot, Google Nest, Ring, and Amazon Blink.
+                    Control Philips Hue lights, SwitchBot curtains and Google Nest thermostats from one dashboard. The shared Kotlin app also connects Ring and Blink cameras, with native widgets for quick access on Android and iOS.
                   </p>
                   <div class="flex flex-wrap gap-2 pt-1">
                     <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Jetpack Glance</span>
@@ -257,68 +265,30 @@
                 </div>
                 <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
                   <a href="https://anibalbastiass.github.io/abs-home-manager/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
-                    <span>Launch Live Showcase</span>
+                    <span>View documentation</span>
                     <span class="material-symbols-outlined text-base">open_in_new</span>
                   </a>
-                  <span class="font-mono text-xs text-ink-muted truncate">anibalbastiass.github.io/abs-home-manager</span>
+                  <span class="font-mono text-xs text-ink-muted">Docs preview</span>
                 </div>
               </div>
             </article>
 
-            <!-- Flagship 2: ABS Cart Linker -->
+            <!-- Flagship 3: ABS Cart Linker -->
             <article class="rounded-2xl bg-carbon border border-hairline overflow-hidden flex flex-col h-full group hover:border-blue-signal/60 transition-colors">
-              <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-obsidian via-cobalt-deep to-carbon-elevated border-b border-hairline p-6 flex flex-col justify-between">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-blue-signal"></span>
-                    <span class="font-mono text-xs text-ink-primary">ABS Cart Linker · :retailer-sdk</span>
-                  </div>
-                  <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian/80 border border-hairline text-blue-signal">FLY.IO · KMP</span>
-                </div>
-                <div class="grid grid-cols-12 gap-2.5 my-3 items-center">
-                  <div class="col-span-5 rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1.5">
-                    <span class="font-mono text-[10px] text-blue-signal uppercase">Cookidoo Share</span>
-                    <span class="font-mono text-[11px] text-ink-primary">500g unsalted butter</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">2 lb cherry tomatoes</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">1 tbsp olive oil</span>
-                  </div>
-                  <div class="col-span-2 flex flex-col items-center justify-center text-android-mint gap-1">
-                    <span class="material-symbols-outlined text-xl">arrow_forward</span>
-                    <span class="font-mono text-[10px]">SDK</span>
-                  </div>
-                  <div class="col-span-5 grid grid-cols-2 gap-1.5">
-                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
-                      <span class="font-display text-xs font-semibold text-ink-primary block">Kroger</span>
-                      <span class="font-mono text-[10px] text-android-mint">Cart Ready</span>
-                    </div>
-                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
-                      <span class="font-display text-xs font-semibold text-ink-primary block">Walmart</span>
-                      <span class="font-mono text-[10px] text-blue-signal">Catalog</span>
-                    </div>
-                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
-                      <span class="font-display text-xs font-semibold text-ink-primary block">DoorDash</span>
-                      <span class="font-mono text-[10px] text-android-mint">CLI Sync</span>
-                    </div>
-                    <div class="rounded-lg bg-obsidian/85 border border-hairline p-2 text-center">
-                      <span class="font-display text-xs font-semibold text-ink-primary block">Uber Eats</span>
-                      <span class="font-mono text-[10px] text-blue-signal">Assistant</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="flex items-center justify-between rounded-lg bg-obsidian/80 border border-hairline px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
-                  <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-android-mint">shopping_cart_checkout</span> Quantities Preserved · Pre-Checkout Review</span>
-                  <span class="text-ink-primary">Android · iOS</span>
-                </div>
+              <div class="bg-obsidian border-b border-hairline">
+                <a href="images/flagships/cart.webp" target="_blank" rel="noopener noreferrer" class="block cursor-zoom-in  focus-visible:outline-blue-signal" title="Open full-size screenshot">
+                  <img src="images/flagships/cart.webp" alt="Cart Linker documentation comparing recipe quantities with grocery packages" width="1180" height="540" class="block w-full h-auto" loading="lazy" decoding="async">
+                </a>
               </div>
-              <div class="p-8 flex flex-col flex-1 justify-between gap-6">
+              <div class="min-w-0 p-5 sm:p-8 flex flex-col flex-1 justify-between gap-6">
                 <div class="flex flex-col gap-4">
-                  <div class="flex items-center justify-between gap-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-blue-signal">Commerce · KMP · Fly.io</span>
                     <span class="font-mono text-xs text-ink-muted">:retailer-sdk · JVM · Python</span>
                   </div>
-                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Cart Linker (ABS Thermomix Linker)</h3>
+                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Cart Linker</h3>
                   <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
-                    Cross-platform Kotlin Multiplatform &amp; Compose Multiplatform app + modular <code class="font-mono text-ink-primary">:retailer-sdk</code> and Kotlin/JVM &amp; Python backends on Fly.io bridging Cookidoo meal-plan ingredient lists directly into US grocery carts across Kroger, Walmart, DoorDash, and Uber Eats.
+                    Share a Cookidoo list from Android or iOS, match ingredients to grocery products and compare recipe amounts with package sizes. Review a Kroger cart, try the private DoorDash beta, browse Walmart products or copy the list to Uber Eats.
                   </p>
                   <div class="flex flex-wrap gap-2 pt-1">
                     <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">:retailer-sdk</span>
@@ -337,83 +307,10 @@
                 </div>
                 <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
                   <a href="https://anibalbastiass.github.io/abs-thermomix-linker/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
-                    <span>Launch Live Showcase</span>
+                    <span>View documentation</span>
                     <span class="material-symbols-outlined text-base">open_in_new</span>
                   </a>
-                  <span class="font-mono text-xs text-ink-muted truncate">anibalbastiass.github.io/abs-thermomix-linker</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- Flagship 3: ABS Leaf Recognition -->
-            <article class="lg:col-span-2 rounded-2xl bg-carbon border border-hairline overflow-hidden grid grid-cols-1 lg:grid-cols-2 group hover:border-android-mint/60 transition-colors">
-              <div class="relative aspect-video lg:aspect-auto lg:min-h-full overflow-hidden bg-gradient-to-br from-obsidian via-carbon-elevated to-cobalt-deep border-b lg:border-b-0 lg:border-r border-hairline p-6 flex flex-col justify-between">
-                <div class="flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-android-mint"></span>
-                    <span class="font-mono text-xs text-ink-primary">ABS Leaf Recognition · Botanical AI</span>
-                  </div>
-                  <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian/80 border border-hairline text-android-mint">HYBRID ML · KMP</span>
-                </div>
-                <div class="grid grid-cols-3 gap-2.5 my-4">
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-android-mint">
-                      <span class="material-symbols-outlined text-lg">eco</span>
-                      <span class="font-mono text-[10px]">LiteRT</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">On-Device Gate</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">CameraX · Quality</span>
-                  </div>
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-blue-signal">
-                      <span class="material-symbols-outlined text-lg">auto_awesome</span>
-                      <span class="font-mono text-[10px]">Gemini API</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">Trait Extractor</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">Margin · Venation</span>
-                  </div>
-                  <div class="rounded-xl bg-obsidian/85 border border-hairline p-3 flex flex-col gap-1">
-                    <div class="flex items-center justify-between text-android-mint">
-                      <span class="material-symbols-outlined text-lg">biotech</span>
-                      <span class="font-mono text-[10px]">Pl@ntNet</span>
-                    </div>
-                    <span class="font-display text-xs font-semibold text-ink-primary">Species Match</span>
-                    <span class="font-mono text-[11px] text-ink-secondary">85k+ Taxa</span>
-                  </div>
-                </div>
-                <div class="flex items-center justify-between rounded-lg bg-obsidian/80 border border-hairline px-3.5 py-2 font-mono text-[11px] text-ink-secondary">
-                  <span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-android-mint">psychology</span> Structured Morphology · Offline Herbarium</span>
-                  <span class="text-ink-primary">Android · iOS · Firebase</span>
-                </div>
-              </div>
-              <div class="p-8 flex flex-col flex-1 justify-between gap-6">
-                <div class="flex flex-col gap-4">
-                  <div class="flex items-center justify-between gap-4">
-                    <span class="font-mono text-xs px-2.5 py-1 rounded bg-carbon-elevated border border-hairline text-android-mint">AI · KMP · Firebase</span>
-                    <span class="font-mono text-xs text-ink-muted">Android · iOS · Web</span>
-                  </div>
-                  <h3 class="font-display text-2xl font-bold text-ink-primary">ABS Leaf Recognition</h3>
-                  <p class="text-sm text-ink-secondary leading-relaxed text-pretty">
-                    AI-powered botanical recognition platform built with Kotlin Multiplatform &amp; Compose Multiplatform (CameraX / AVFoundation + LiteRT on-device gate), Firebase Serverless backend, Gemini API structured morphological trait extraction (blade shape, margin, venation, apex), and Pl@ntNet 85k+ species verification.
-                  </p>
-                  <div class="flex flex-wrap gap-2 pt-1">
-                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">LiteRT</span>
-                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Gemini API</span>
-                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Pl@ntNet</span>
-                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">Firebase Serverless</span>
-                    <span class="px-2.5 py-1 rounded bg-obsidian border border-hairline font-mono text-xs text-ink-secondary">KMP · Compose</span>
-                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#4285F4]/15 border border-[#4285F4]/40 font-mono text-xs text-[#93C5FD]" title="Developed with Gemini Neon AI workflows">
-                      <svg viewBox="0 0 24 24" class="w-3 h-3 fill-[#4E8CFF] shrink-0" aria-hidden="true"><path d="M12 1C12 7.075 16.925 12 23 12C16.925 12 12 16.925 12 23C12 16.925 7.075 12 1 12C7.075 12 12 7.075 12 1Z"/></svg>
-                      <span>Gemini Neon</span>
-                    </span>
-                  </div>
-                </div>
-                <div class="pt-4 border-t border-hairline flex items-center justify-between gap-4">
-                  <a href="https://abs-leaf-recognition.web.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-signal hover:text-blue-soft transition-colors">
-                    <span>Launch Live Showcase</span>
-                    <span class="material-symbols-outlined text-base">open_in_new</span>
-                  </a>
-                  <span class="font-mono text-xs text-ink-muted truncate">abs-leaf-recognition.web.app</span>
+                  <span class="font-mono text-xs text-ink-muted">Docs preview</span>
                 </div>
               </div>
             </article>

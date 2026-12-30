@@ -64,7 +64,7 @@ Defined in the inline `tailwind.config` inside `<head>` of `index.html`:
 3. **Institution & Brand Icons:**
    - Company logos in `#career` live in `images/logos/*.png` (match container background to logo contrast: `bg-obsidian` for dark icons like GameChanger/SweatWorks, `bg-white` for transparent/light icons, brand tint for solid-color marks like Scotiabank/carsales).
    - Course/certification badges in `#credentials` use inline SVGs or Material Symbols so they never break.
-4. **Flagship Project Previews:** The two flagship cards (`#flagships`) use pure Tailwind/HTML product UI previews rather than external screenshots so they load instantaneously and match the dark theme.
+4. **Flagship Project Previews:** Use self-hosted WebP images under `images/flagships/`. Distinguish app screenshots from documentation previews and link each image to its full-size version.
 
 ---
 
@@ -88,6 +88,7 @@ At the bottom of `index.html`, a small zero-dependency `<script>` keeps time-sen
 - **X:** `https://x.com/anibal_bastias`
 - **Email:** `anibal.bastias@gmail.com`
 - **Flagship Portals:**
+  - ABS Leaf Recognition: `https://abs-leaf-recognition.web.app/`
   - ABS Smart Home: `https://anibalbastiass.github.io/abs-home-manager/`
   - ABS Cart Linker: `https://anibalbastiass.github.io/abs-thermomix-linker/`
 
