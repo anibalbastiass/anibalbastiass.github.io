@@ -22,7 +22,7 @@ jobs:
               await page.evaluate(()=>document.fonts.ready);
               const el = page.locator(selector);
               const box = await el.boundingBox();
-              const data = await page.screenshot({clip:{x:0,y:box.y+(box.height-540)/2,width:1180,height:540},type:'jpeg',quality:90});
+              const data = await page.screenshot({clip:{x:0,y:box.y+(box.height-540)/2,width:1180,height:540},type:'jpeg',quality:88});
               for (const chunk of data.toString('base64').match(/.{1,3000}/g)) console.log(name+'-img:'+chunk);
             }
             await browser.close();
